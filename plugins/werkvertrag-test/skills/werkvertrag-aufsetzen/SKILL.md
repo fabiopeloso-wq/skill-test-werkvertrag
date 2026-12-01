@@ -1,6 +1,7 @@
 ---
 name: werkvertrag-aufsetzen
 description: "Setzt einen Werkvertrag zwischen Generalunternehmung und Unternehmer aus einer Offerte auf, nach fester Vorlage und festen Regeln. Verwenden, wenn jemand einen Werkvertrag erstellen, aufsetzen oder entwerfen will, eine Offerte in einen Werkvertrag überführen will oder den Testlauf Werkvertrag verlangt."
+allowed-tools: Read
 ---
 
 # Werkvertrag aufsetzen
@@ -14,6 +15,8 @@ Dieser Skill gehört zu einem Test von SPACE Media. Er prüft, ob ein fester Abl
 | [regeln.md](regeln.md) | Regeln, Standardwerte, Rechenweg und Regelstand. Gilt bei jedem Lauf. |
 | [vorlage-werkvertrag.md](vorlage-werkvertrag.md) | Vertragsvorlage mit festem Aufbau und Wortlaut. |
 | [beispiel-offerte.md](beispiel-offerte.md) | Erfundene Offerte für den Testlauf. |
+
+Die drei Dateien liegen im selben Ordner wie diese Anleitung. Schreib auf Deutsch (Schweiz) und sprich die Person mit Du an.
 
 ## Ablauf
 
