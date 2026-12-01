@@ -1,6 +1,6 @@
 # Regeln und Standardwerte
 
-**Regelstand 1.0.2 vom 02.12.2026**
+**Regelstand 1.0.3 vom 02.12.2026**
 
 Diese Datei pflegt der Admin des Repositories (SPACE Media). Wer den Skill nutzt, kann sie lesen und nicht ändern. Alle Werte sind erfunden und gelten nur für den Test.
 
@@ -49,9 +49,9 @@ Diese Datei pflegt der Admin des Repositories (SPACE Media). Wer den Skill nutzt
 
 ## Rechenweg
 
-Die Preistabelle hat immer genau diese neun Zeilen, in dieser Reihenfolge.
+Die Preistabelle im Vertrag hat zwei Spalten, «Position» und «Betrag CHF». Sie hat immer genau diese neun Zeilen, in dieser Reihenfolge. In der Spalte «Position» steht der Text aus der zweiten Spalte unten. Die Kürzel A bis G dienen nur dem Rechenweg und stehen nicht im Vertrag. Die Zeilen E und G sind fett.
 
-| Zeile | Text in der Tabelle | So gerechnet |
+| Kürzel | Position im Vertrag | So gerechnet |
 |---|---|---|
 | A | Offertbetrag exkl. MWST | Total der Offerte exkl. MWST |
 | B | Rabatt, mit dem Satz aus der Offerte | A mal Rabattsatz, auf Rappen gerundet. Nennt die Offerte keinen Rabatt, gilt 0 %. |

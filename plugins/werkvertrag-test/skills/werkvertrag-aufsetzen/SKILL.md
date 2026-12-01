@@ -27,7 +27,7 @@ Arbeite die Schritte in dieser Reihenfolge ab.
 4. **Lücken markieren.** Stelle keine Rückfragen zu fehlenden Angaben. Was fehlt, heisst im Vertrag `[OFFEN]` und steht im Abschluss.
 5. **Werkpreis rechnen.** Folge dem Rechenweg in `regeln.md` Zeile für Zeile. Prüfe zuerst, ob die Summe der Positionen dem Total der Offerte entspricht. Stimmt sie nicht, rechne mit dem Total der Offerte und melde die Differenz unter «Offene Punkte».
 6. **Vertrag ausfüllen.** Übernimm Aufbau, Reihenfolge und Wortlaut der Vorlage. Ersetze nur die Platzhalter in doppelten geschweiften Klammern.
-7. **Ausgeben.** Im Chat und in Cowork als ein Dokument mit dem Titel «Werkvertrag» und der Vertragsnummer. In Claude Code als Datei `werkvertrag-<vertragsnummer>.md` im aktuellen Ordner. Der Dateiname ist klein geschrieben, aus `[OFFEN]` wird dort `offen`.
+7. **Ausgeben.** Im Chat und in Cowork als ein Dokument mit dem Titel «Werkvertrag» und der Vertragsnummer. In Claude Code als Datei `werkvertrag-<vertragsnummer>.md` im aktuellen Ordner. Der Dateiname ist klein geschrieben, aus `[OFFEN]` wird dort `offen`. Nenne den Dateinamen in einer Zeile vor dem Abschluss.
 8. **Abschluss schreiben.** Nach dem Dokument folgt eine kurze Nachricht in genau der Form unten.
 
 ## Abschluss
@@ -47,7 +47,7 @@ Regelstand wörtlich aus regeln.md · Skill-Test SPACE Media
 Der Vertrag ist ein Entwurf. Gültig wird er erst nach Prüfung und Unterschrift.
 ```
 
-Schreib sonst nichts dazu. Keine Einleitung, keine Zusammenfassung des Vertrags, keine Vorschläge.
+In Claude Code steht davor die Zeile mit dem Dateinamen. Sonst schreibst du nichts dazu. Keine Einleitung, keine Zusammenfassung des Vertrags, keine Vorschläge.
 
 ## Wenn die Person etwas anderes will
 
