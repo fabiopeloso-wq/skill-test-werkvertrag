@@ -1,6 +1,6 @@
 # Regeln und Standardwerte
 
-**Regelstand 1.0.1 vom 02.12.2026**
+**Regelstand 1.0.2 vom 02.12.2026**
 
 Diese Datei pflegt der Admin des Repositories (SPACE Media). Wer den Skill nutzt, kann sie lesen und nicht ändern. Alle Werte sind erfunden und gelten nur für den Test.
 

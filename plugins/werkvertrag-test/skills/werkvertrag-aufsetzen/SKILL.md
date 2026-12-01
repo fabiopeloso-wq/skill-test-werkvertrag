@@ -1,7 +1,6 @@
 ---
 name: werkvertrag-aufsetzen
 description: "Setzt einen Werkvertrag zwischen Generalunternehmung und Unternehmer aus einer Offerte auf, nach fester Vorlage und festen Regeln. Verwenden, wenn jemand einen Werkvertrag erstellen, aufsetzen oder entwerfen will, eine Offerte in einen Werkvertrag überführen will oder den Testlauf Werkvertrag verlangt."
-allowed-tools: Read
 ---
 
 # Werkvertrag aufsetzen
