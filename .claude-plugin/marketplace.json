@@ -1,0 +1,14 @@
+{
+  "name": "space-media-skill-test",
+  "description": "Test von SPACE Media. Skills liegen zentral in einem GitHub-Repository und werden nur vom Admin gepflegt. Alle Inhalte sind erfunden.",
+  "owner": {
+    "name": "SPACE Media"
+  },
+  "plugins": [
+    {
+      "name": "werkvertrag-test",
+      "source": "./plugins/werkvertrag-test",
+      "description": "Testablauf Werkvertrag. Aus einer Unternehmer-Offerte entsteht ein Vertrag nach fester Vorlage und festen Regeln."
+    }
+  ]
+}
