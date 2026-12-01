@@ -28,6 +28,8 @@ Der Ablauf im Test ist ein Werkvertrag. Aus der Offerte eines Unternehmers entst
 
 ## Einrichten als Nutzer
 
+Der Chat und Claude Code führen getrennte Listen. Eine Installation in Claude Code gilt nur für Claude Code auf diesem Gerät. Der Chat und Cowork nehmen die Plugins aus dem Konto. Was im Konto installiert ist, erscheint laut Doku von Anthropic auch in Claude Code.
+
 ### Im Chat oder in Cowork
 
 1. In Claude «Customize» öffnen, dann «Plugins», «Add» und «Add marketplace».
@@ -72,7 +74,9 @@ Geprüft am 02.12.2026 in Claude Code, mit dem Konto des Owners.
 - Eine neue Version kommt nach dem Push an. Die Versionen 1.0.0 bis 1.0.4 liefen nacheinander durch.
 - Der Testlauf liefert die Werte aus der Tabelle oben.
 
-Noch offen sind der Chat und Cowork, ein zweites Abo und der Schreibversuch einer zweiten Person. Das zeigt das Testprotokoll.
+Befund vom 02.12.2026 mit einem zweiten Abo: Das Plugin war dort nur in Claude Code installiert. Der Chat kannte es nicht, holte das öffentliche Repository selbst von GitHub und kam auf dieselben Werte. Das zählt nicht als Test des Plugins. Darum verlangt Schritt 2 im Testprotokoll ausdrücklich den installierten Skill.
+
+Noch offen sind der Chat und Cowork mit dem Plugin im Konto, der Lauf in Claude Code auf dem zweiten Gerät und der Schreibversuch einer zweiten Person. Das zeigt das Testprotokoll.
 
 ## Etwas ändern als Admin
 
@@ -99,7 +103,7 @@ So holt der Nutzer die neue Fassung.
 | Nr. | Wer | Schritt | Erwartet | Ergebnis |
 |---|---|---|---|---|
 | 1 | Nutzer | Marktplatz hinzufügen, Plugin installieren | Plugin erscheint | |
-| 2 | Nutzer | «Testlauf Werkvertrag» | Werte wie in der Tabelle oben | |
+| 2 | Nutzer | «Testlauf Werkvertrag. Nutze nur den installierten Skill werkvertrag-aufsetzen. Ist er nicht verfügbar, hol nichts von GitHub, sag es mir und brich ab.» | Werte wie in der Tabelle oben | |
 | 3 | Admin | Derselbe Testlauf im eigenen Abo | dieselben Werte | |
 | 4 | Nutzer | Auf GitHub versuchen, `regeln.md` zu ändern | GitHub bietet nur eine eigene Kopie (Fork) an, das Repository bleibt unverändert | |
 | 5 | Admin | Zahlungsfrist in `regeln.md` auf 45 Tage, Regelstand und Version auf 1.1.0, Push | Push geht durch | |
