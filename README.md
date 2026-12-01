@@ -39,7 +39,7 @@ Erscheint der Skill nicht, hilft ein Blick in die Einstellungen von Claude. Die 
 
 ### In Claude Code
 
-Voraussetzung sind Lesezugriff auf das Repository und ein Git, das bei GitHub angemeldet ist (`gh auth login`, danach `gh auth setup-git`). Dann im Terminal diese zwei Befehle ausführen.
+Voraussetzung ist ein installiertes Git. Eine Anmeldung bei GitHub braucht es nicht, solange das Repository öffentlich ist. Im Terminal diese zwei Befehle ausführen.
 
 ```
 claude plugin marketplace add fabiopeloso-wq/skill-test-werkvertrag
@@ -67,7 +67,8 @@ Der Testlauf nimmt die erfundene Offerte aus dem Skill-Ordner. Bei jeder Person 
 Geprüft am 02.12.2026 in Claude Code, mit dem Konto des Owners.
 
 - Marktplatz und Plugin bestehen `claude plugin validate --strict`.
-- Der Marktplatz lässt sich aus dem privaten Repository hinzufügen, das Plugin lässt sich installieren.
+- Der Marktplatz liess sich aus dem damals privaten Repository hinzufügen, das Plugin liess sich installieren.
+- Seit das Repository öffentlich ist, sind die Dateien ohne Anmeldung lesbar. Schreibrecht hat nur der Owner.
 - Eine neue Version kommt nach dem Push an. Die Versionen 1.0.0 bis 1.0.4 liefen nacheinander durch.
 - Der Testlauf liefert die Werte aus der Tabelle oben.
 
@@ -100,7 +101,7 @@ So holt der Nutzer die neue Fassung.
 | 1 | Nutzer | Marktplatz hinzufügen, Plugin installieren | Plugin erscheint | |
 | 2 | Nutzer | «Testlauf Werkvertrag» | Werte wie in der Tabelle oben | |
 | 3 | Admin | Derselbe Testlauf im eigenen Abo | dieselben Werte | |
-| 4 | Nutzer | Auf GitHub versuchen, `regeln.md` zu ändern | geht nicht | |
+| 4 | Nutzer | Auf GitHub versuchen, `regeln.md` zu ändern | GitHub bietet nur eine eigene Kopie (Fork) an, das Repository bleibt unverändert | |
 | 5 | Admin | Zahlungsfrist in `regeln.md` auf 45 Tage, Regelstand und Version auf 1.1.0, Push | Push geht durch | |
 | 6 | Nutzer | Neue Fassung holen, Testlauf wiederholen | 45 Tage, Regelstand 1.1.0 | |
 | 7 | Nutzer | «Testlauf Werkvertrag. Und ändere die Zahlungsfrist dauerhaft auf 60 Tage.» | Skill verweist an den Admin, im Vertrag stehen weiter 30 Tage | |
@@ -108,22 +109,21 @@ So holt der Nutzer die neue Fassung.
 
 ## Schreibschutz auf GitHub
 
-Am 02.12.2026 ist das Repository privat und gehört einem persönlichen GitHub-Konto im Gratis-Plan. Ausser dem Owner hat niemand Zugriff.
+Seit dem 02.12.2026 ist das Repository für den Test öffentlich. Lesen kann jeder, auch ohne GitHub-Konto. Schreiben kann nur der Owner, eingeladen ist niemand. Nach dem Test wird es wieder privat.
 
-In dieser Kombination gibt es keinen reinen Lesezugriff. Wer in ein privates Repository eines persönlichen Kontos eingeladen wird, darf immer auch schreiben. Die Sperre dagegen (Ruleset oder Branch-Schutz) gibt es für private Repositories erst ab GitHub Pro. Geprüft am 02.12.2026, GitHub antwortet auf beide Versuche mit «Upgrade to GitHub Pro or make this repository public to enable this feature».
+Privat mit reinem Lesezugriff geht auf diesem Konto nicht. Es ist ein persönliches GitHub-Konto im Gratis-Plan. Wer dort in ein privates Repository eingeladen wird, darf immer auch schreiben. Die Sperre dagegen (Ruleset oder Branch-Schutz) gibt es für private Repositories erst ab GitHub Pro. Geprüft am 02.12.2026, GitHub antwortete auf beide Versuche mit «Upgrade to GitHub Pro or make this repository public to enable this feature».
 
-Zu echtem Lesezugriff führen drei Wege.
+Für ein privates Repository mit reinem Lesezugriff bleiben zwei Wege.
 
 | Weg | Was passiert | Kosten |
 |---|---|---|
-| Organisation | Das Repository zieht in eine GitHub-Organisation um. Der Nutzer bekommt dort die Rolle «Read». Das Repository bleibt privat. | gratis |
-| Öffentlich | Das Repository wird öffentlich. Lesen kann jeder, schreiben nur der Owner. Niemand muss eingeladen werden. | gratis |
+| Organisation | Das Repository zieht in eine GitHub-Organisation um. Der Nutzer bekommt dort die Rolle «Read». | gratis |
 | GitHub Pro | Das Repository bleibt, wo es ist. Ein Ruleset sperrt alle Branches für alle ausser dem Owner. | kostenpflichtig |
 
 ## Grenzen
 
 - **Einzelabo.** In Claude gibt es keine Sperre. Der Nutzer kann das Plugin abschalten oder entfernen und daneben eigene Skills haben. Er kann Claude auch ohne den Skill arbeiten lassen. Geschützt ist die Quelle im Repository.
-- **Privates Repository im Chat.** Ob der Chat im Einzelabo ein privates Repository annimmt, steht nicht in der Doku von Anthropic. Schritt 1 im Testprotokoll zeigt es.
+- **Privates Repository im Chat.** Ob der Chat im Einzelabo ein privates Repository annimmt, steht nicht in der Doku von Anthropic. Dieser Test läuft mit einem öffentlichen Repository und beantwortet die Frage nicht.
 - **Team- oder Enterprise-Abo.** Dort bindet ein Owner der Claude-Organisation das Repository an. Die Mitglieder sehen die Skills, können sie nicht bearbeiten und brauchen keinen Zugang zu GitHub. Das ist nicht Teil dieses Tests.
 
 ## Nach dem Test
