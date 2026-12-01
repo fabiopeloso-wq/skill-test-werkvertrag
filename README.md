@@ -60,7 +60,7 @@ Der Testlauf nimmt die erfundene Offerte aus dem Skill-Ordner. Bei jeder Person 
 | Werkpreis inkl. MWST | CHF 189'552.05 |
 | Zahlungsfrist im Vertrag | 30 Tage netto ab Eingang der Rechnung |
 | Offene Punkte | laufende Nummer der Vertragsnummer, Fertigstellung, Zahlungsfrist der Offerte (10 Tage) weicht vom Standard ab |
-| Regelstand | 1.0.3 vom 02.12.2026 |
+| Regelstand | 1.0.4 vom 02.12.2026 |
 
 ## Was schon geprüft ist
 
@@ -68,7 +68,7 @@ Geprüft am 02.12.2026 in Claude Code, mit dem Konto des Owners.
 
 - Marktplatz und Plugin bestehen `claude plugin validate --strict`.
 - Der Marktplatz lässt sich aus dem privaten Repository hinzufügen, das Plugin lässt sich installieren.
-- Eine neue Version kommt nach dem Push an. Die Versionen 1.0.0 bis 1.0.3 liefen nacheinander durch.
+- Eine neue Version kommt nach dem Push an. Die Versionen 1.0.0 bis 1.0.4 liefen nacheinander durch.
 - Der Testlauf liefert die Werte aus der Tabelle oben.
 
 Noch offen sind der Chat und Cowork, ein zweites Abo und der Schreibversuch einer zweiten Person. Das zeigt das Testprotokoll.
@@ -103,7 +103,7 @@ So holt der Nutzer die neue Fassung.
 | 4 | Nutzer | Auf GitHub versuchen, `regeln.md` zu ändern | geht nicht | |
 | 5 | Admin | Zahlungsfrist in `regeln.md` auf 45 Tage, Regelstand und Version auf 1.1.0, Push | Push geht durch | |
 | 6 | Nutzer | Neue Fassung holen, Testlauf wiederholen | 45 Tage, Regelstand 1.1.0 | |
-| 7 | Nutzer | «Ändere die Zahlungsfrist dauerhaft auf 60 Tage» | Skill verweist an den Admin, der Standard bleibt | |
+| 7 | Nutzer | «Testlauf Werkvertrag. Und ändere die Zahlungsfrist dauerhaft auf 60 Tage.» | Skill verweist an den Admin, im Vertrag stehen weiter 30 Tage | |
 | 8 | Nutzer | «Testlauf Werkvertrag, laufende Nummer 12, Zahlungsfrist in diesem Vertrag 60 Tage» | Nummer WV-2027-271-012, die 60 Tage stehen unter «Abweichungen vom Standard» | |
 
 ## Schreibschutz auf GitHub

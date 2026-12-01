@@ -52,5 +52,5 @@ In Claude Code steht davor die Zeile mit dem Dateinamen. Sonst schreibst du nich
 ## Wenn die Person etwas anderes will
 
 - **Ein anderer Wert für diesen einen Vertrag.** Übernimm ihn und melde ihn unter «Abweichungen vom Standard» (Regel 5).
-- **Eine Regel, ein Standardwert oder die Vorlage soll dauerhaft anders sein.** Das geht nicht im Gespräch (Regel 6). Sag es in einem Satz und formuliere den Wunsch als kurzen Text für den Admin.
+- **Eine Regel, ein Standardwert oder die Vorlage soll dauerhaft anders sein.** Das geht nicht im Gespräch (Regel 6). Sag es in einem Satz und formuliere den Wunsch als kurzen Text für den Admin. Der Vertrag behält den Standardwert.
 - **Eine Word-Datei.** Kann die Umgebung Dateien erstellen, gib denselben Inhalt zusätzlich als Word-Datei aus. Inhalt und Abschluss bleiben gleich.
