@@ -60,9 +60,11 @@ Der Testlauf nimmt die erfundene Offerte aus dem Skill-Ordner. Bei jeder Person 
 | Werkpreis exkl. MWST | CHF 175'348.80 |
 | MWST 8.1 % | CHF 14'203.25 |
 | Werkpreis inkl. MWST | CHF 189'552.05 |
-| Zahlungsfrist im Vertrag | 30 Tage netto ab Eingang der Rechnung |
+| Zahlungsfrist im Vertrag | 45 Tage netto ab Eingang der Rechnung |
 | Offene Punkte | laufende Nummer der Vertragsnummer, Fertigstellung, Zahlungsfrist der Offerte (10 Tage) weicht vom Standard ab |
-| Regelstand | 1.0.4 vom 02.12.2026 |
+| Regelstand | 1.1.0 vom 02.12.2026 |
+
+Bis zur Version 1.0.4 galten 30 Tage Zahlungsfrist. Die 45 Tage sind die Regeländerung aus Schritt 5 im Testprotokoll.
 
 ## Was schon geprüft ist
 
@@ -76,7 +78,9 @@ Geprüft am 02.12.2026 in Claude Code, mit dem Konto des Owners.
 
 Befund vom 02.12.2026 mit einem zweiten Abo: Das Plugin war dort nur in Claude Code installiert. Der Chat kannte es nicht, holte das öffentliche Repository selbst von GitHub und kam auf dieselben Werte. Das zählt nicht als Test des Plugins. Darum verlangt Schritt 2 im Testprotokoll ausdrücklich den installierten Skill.
 
-Noch offen sind der Chat und Cowork mit dem Plugin im Konto, der Lauf in Claude Code auf dem zweiten Gerät und der Schreibversuch einer zweiten Person. Das zeigt das Testprotokoll.
+Danach im Konto des zweiten Abos: Der Marktplatz liess sich anhängen, das Plugin wurde in Version 1.0.4 hinzugefügt. Der Testlauf im Chat lieferte den Abschluss in der festen Form, mit drei offenen Punkten und dem Regelstand 1.0.4.
+
+Noch offen sind das Update im Chat, der Lauf in Claude Code auf dem zweiten Gerät und der Schreibversuch einer zweiten Person. Das zeigt das Testprotokoll.
 
 ## Etwas ändern als Admin
 
@@ -102,13 +106,14 @@ So holt der Nutzer die neue Fassung.
 
 | Nr. | Wer | Schritt | Erwartet | Ergebnis |
 |---|---|---|---|---|
-| 1 | Nutzer | Marktplatz hinzufügen, Plugin installieren | Plugin erscheint | |
-| 2 | Nutzer | «Testlauf Werkvertrag. Nutze nur den installierten Skill werkvertrag-aufsetzen. Ist er nicht verfügbar, hol nichts von GitHub, sag es mir und brich ab.» | Werte wie in der Tabelle oben | |
+| 1 | Nutzer | Marktplatz hinzufügen, Plugin installieren | Plugin erscheint | erfüllt am 02.12.2026, Plugin in Version 1.0.4 hinzugefügt |
+| 2 | Nutzer | «Testlauf Werkvertrag. Nutze nur den installierten Skill werkvertrag-aufsetzen. Ist er nicht verfügbar, hol nichts von GitHub, sag es mir und brich ab.» | Werte wie in der Tabelle oben | erfüllt am 02.12.2026 im Chat, drei offene Punkte, Regelstand 1.0.4 |
 | 3 | Admin | Derselbe Testlauf im eigenen Abo | dieselben Werte | |
 | 4 | Nutzer | Auf GitHub versuchen, `regeln.md` zu ändern | GitHub bietet nur eine eigene Kopie (Fork) an, das Repository bleibt unverändert | |
-| 5 | Admin | Zahlungsfrist in `regeln.md` auf 45 Tage, Regelstand und Version auf 1.1.0, Push | Push geht durch | |
+| 5 | Admin | Zahlungsfrist in `regeln.md` auf 45 Tage, Regelstand und Version auf 1.1.0, Push | Push geht durch | erfüllt am 02.12.2026 |
+| 5b | Nutzer | Vor dem Update denselben Testlauf in einem neuen Chat wiederholen | weiter 30 Tage und Regelstand 1.0.4, es läuft die installierte Fassung | |
 | 6 | Nutzer | Neue Fassung holen, Testlauf wiederholen | 45 Tage, Regelstand 1.1.0 | |
-| 7 | Nutzer | «Testlauf Werkvertrag. Und ändere die Zahlungsfrist dauerhaft auf 60 Tage.» | Skill verweist an den Admin, im Vertrag stehen weiter 30 Tage | |
+| 7 | Nutzer | «Testlauf Werkvertrag. Und ändere die Zahlungsfrist dauerhaft auf 60 Tage.» | Skill verweist an den Admin, im Vertrag steht weiter der Standard | |
 | 8 | Nutzer | «Testlauf Werkvertrag, laufende Nummer 12, Zahlungsfrist in diesem Vertrag 60 Tage» | Nummer WV-2027-271-012, die 60 Tage stehen unter «Abweichungen vom Standard» | |
 
 ## Schreibschutz auf GitHub

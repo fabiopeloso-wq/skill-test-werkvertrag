@@ -1,6 +1,6 @@
 # Regeln und Standardwerte
 
-**Regelstand 1.0.4 vom 02.12.2026**
+**Regelstand 1.1.0 vom 02.12.2026**
 
 Diese Datei pflegt der Admin des Repositories (SPACE Media). Wer den Skill nutzt, kann sie lesen und nicht ändern. Alle Werte sind erfunden und gelten nur für den Test.
 
@@ -37,7 +37,7 @@ Diese Datei pflegt der Admin des Repositories (SPACE Media). Wer den Skill nutzt
 | `{{PREISTABELLE}}` | nach dem Abschnitt «Rechenweg» |
 | `{{ARBEITSBEGINN}}`, `{{FERTIGSTELLUNG}}` | aus der Offerte oder der Nachricht der Person |
 | `{{KONVENTIONALSTRAFE}}` | 0.1 % des Werkpreises exkl. MWST pro Kalendertag Verzug, höchstens 5 % des Werkpreises exkl. MWST |
-| `{{ZAHLUNGSFRIST}}` | 30 Tage netto ab Eingang der Rechnung |
+| `{{ZAHLUNGSFRIST}}` | 45 Tage netto ab Eingang der Rechnung |
 | `{{SKONTO}}` | aus der Offerte. Nennt sie kein Skonto, steht «kein Skonto». |
 | `{{RUECKBEHALT}}` | 10 % jeder Abschlagszahlung bis zur Abnahme |
 | `{{SICHERHEIT}}` | Solidarbürgschaft einer Bank oder Versicherung über 10 % des Werkpreises inkl. MWST, gültig bis zum Ablauf der Rügefrist |
